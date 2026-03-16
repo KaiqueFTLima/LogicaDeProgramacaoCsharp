@@ -1,4 +1,4 @@
-# 🧠 Exercícios de Lógica de Programação – C#
+# Exercícios de Lógica de Programação – C#
 
 Este repositório reúne exercícios de **lógica de programação resolvidos utilizando C#**.
 
@@ -8,7 +8,7 @@ A ideia deste repositório é registrar minha prática, acompanhar minha evoluç
 
 ---
 
-## 🎯 Objetivo
+## Objetivo
 
 O principal objetivo deste repositório é **praticar e consolidar conceitos fundamentais de lógica de programação utilizando C#**, incluindo:
 
@@ -23,7 +23,7 @@ Mais do que apenas resolver os exercícios, o foco é **entender a lógica por t
 
 ---
 
-## 📚 Conteúdo
+## Conteúdo
 
 O repositório contém soluções para exercícios da plataforma **Beecrowd**, organizados de forma simples e sequencial.
 
@@ -45,7 +45,7 @@ Essa organização facilita identificar rapidamente a qual problema cada soluç�
 
 ---
 
-## 🌐 Plataforma utilizada
+## Plataforma utilizada
 
 Beecrowd
 https://beecrowd.com/
