@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kaiqu\\Csharp\\ExercicioProposto5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{976D45D1-243C-405F-8FC2-83E43679ED2F}|ExercicioProposto5\\ExercicioProposto5.csproj|c:\\users\\kaiqu\\csharp\\exercicioproposto5\\exercicioproposto5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{976D45D1-243C-405F-8FC2-83E43679ED2F}|ExercicioProposto5\\ExercicioProposto5.csproj|solutionrelative:exercicioproposto5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kaiqu\\Csharp\\ExercicioProposto5\\ExercicioProposto5\\Program.cs",
+              "RelativeDocumentMoniker": "ExercicioProposto5\\Program.cs",
+              "ToolTip": "C:\\Users\\kaiqu\\Csharp\\ExercicioProposto5\\ExercicioProposto5\\Program.cs",
+              "RelativeToolTip": "ExercicioProposto5\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T22:35:02.125Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

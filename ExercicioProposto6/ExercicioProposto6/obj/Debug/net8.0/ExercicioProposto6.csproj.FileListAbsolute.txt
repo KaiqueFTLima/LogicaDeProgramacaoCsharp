@@ -1,0 +1,14 @@
+C:\Users\kaiqu\Csharp\ExercicioProposto6\ExercicioProposto6\bin\Debug\net8.0\ExercicioProposto6.exe
+C:\Users\kaiqu\Csharp\ExercicioProposto6\ExercicioProposto6\bin\Debug\net8.0\ExercicioProposto6.deps.json
+C:\Users\kaiqu\Csharp\ExercicioProposto6\ExercicioProposto6\bin\Debug\net8.0\ExercicioProposto6.runtimeconfig.json
+C:\Users\kaiqu\Csharp\ExercicioProposto6\ExercicioProposto6\bin\Debug\net8.0\ExercicioProposto6.dll
+C:\Users\kaiqu\Csharp\ExercicioProposto6\ExercicioProposto6\bin\Debug\net8.0\ExercicioProposto6.pdb
+C:\Users\kaiqu\Csharp\ExercicioProposto6\ExercicioProposto6\obj\Debug\net8.0\ExercicioProposto6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kaiqu\Csharp\ExercicioProposto6\ExercicioProposto6\obj\Debug\net8.0\ExercicioProposto6.AssemblyInfoInputs.cache
+C:\Users\kaiqu\Csharp\ExercicioProposto6\ExercicioProposto6\obj\Debug\net8.0\ExercicioProposto6.AssemblyInfo.cs
+C:\Users\kaiqu\Csharp\ExercicioProposto6\ExercicioProposto6\obj\Debug\net8.0\ExercicioProposto6.csproj.CoreCompileInputs.cache
+C:\Users\kaiqu\Csharp\ExercicioProposto6\ExercicioProposto6\obj\Debug\net8.0\ExercicioProposto6.dll
+C:\Users\kaiqu\Csharp\ExercicioProposto6\ExercicioProposto6\obj\Debug\net8.0\refint\ExercicioProposto6.dll
+C:\Users\kaiqu\Csharp\ExercicioProposto6\ExercicioProposto6\obj\Debug\net8.0\ExercicioProposto6.pdb
+C:\Users\kaiqu\Csharp\ExercicioProposto6\ExercicioProposto6\obj\Debug\net8.0\ExercicioProposto6.genruntimeconfig.cache
+C:\Users\kaiqu\Csharp\ExercicioProposto6\ExercicioProposto6\obj\Debug\net8.0\ref\ExercicioProposto6.dll

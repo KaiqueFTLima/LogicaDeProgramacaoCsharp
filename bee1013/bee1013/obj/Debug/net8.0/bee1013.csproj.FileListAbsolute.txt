@@ -1,0 +1,14 @@
+C:\Users\kaiqu\Csharp\bee1013\bee1013\bin\Debug\net8.0\bee1013.exe
+C:\Users\kaiqu\Csharp\bee1013\bee1013\bin\Debug\net8.0\bee1013.deps.json
+C:\Users\kaiqu\Csharp\bee1013\bee1013\bin\Debug\net8.0\bee1013.runtimeconfig.json
+C:\Users\kaiqu\Csharp\bee1013\bee1013\bin\Debug\net8.0\bee1013.dll
+C:\Users\kaiqu\Csharp\bee1013\bee1013\bin\Debug\net8.0\bee1013.pdb
+C:\Users\kaiqu\Csharp\bee1013\bee1013\obj\Debug\net8.0\bee1013.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kaiqu\Csharp\bee1013\bee1013\obj\Debug\net8.0\bee1013.AssemblyInfoInputs.cache
+C:\Users\kaiqu\Csharp\bee1013\bee1013\obj\Debug\net8.0\bee1013.AssemblyInfo.cs
+C:\Users\kaiqu\Csharp\bee1013\bee1013\obj\Debug\net8.0\bee1013.csproj.CoreCompileInputs.cache
+C:\Users\kaiqu\Csharp\bee1013\bee1013\obj\Debug\net8.0\bee1013.dll
+C:\Users\kaiqu\Csharp\bee1013\bee1013\obj\Debug\net8.0\refint\bee1013.dll
+C:\Users\kaiqu\Csharp\bee1013\bee1013\obj\Debug\net8.0\bee1013.pdb
+C:\Users\kaiqu\Csharp\bee1013\bee1013\obj\Debug\net8.0\bee1013.genruntimeconfig.cache
+C:\Users\kaiqu\Csharp\bee1013\bee1013\obj\Debug\net8.0\ref\bee1013.dll

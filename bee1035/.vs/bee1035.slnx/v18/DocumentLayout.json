@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kaiqu\\Csharp\\bee1035\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C07F8716-5D35-4B91-9AB3-F36ECD3B8F27}|bee1035\\bee1035.csproj|c:\\users\\kaiqu\\csharp\\bee1035\\bee1035\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C07F8716-5D35-4B91-9AB3-F36ECD3B8F27}|bee1035\\bee1035.csproj|solutionrelative:bee1035\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kaiqu\\Csharp\\bee1035\\bee1035\\Program.cs",
+              "RelativeDocumentMoniker": "bee1035\\Program.cs",
+              "ToolTip": "C:\\Users\\kaiqu\\Csharp\\bee1035\\bee1035\\Program.cs",
+              "RelativeToolTip": "bee1035\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T18:07:52.563Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

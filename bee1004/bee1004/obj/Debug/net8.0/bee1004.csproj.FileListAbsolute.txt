@@ -1,0 +1,14 @@
+C:\Users\kaiqu\Csharp\bee1004\bee1004\bin\Debug\net8.0\bee1004.exe
+C:\Users\kaiqu\Csharp\bee1004\bee1004\bin\Debug\net8.0\bee1004.deps.json
+C:\Users\kaiqu\Csharp\bee1004\bee1004\bin\Debug\net8.0\bee1004.runtimeconfig.json
+C:\Users\kaiqu\Csharp\bee1004\bee1004\bin\Debug\net8.0\bee1004.dll
+C:\Users\kaiqu\Csharp\bee1004\bee1004\bin\Debug\net8.0\bee1004.pdb
+C:\Users\kaiqu\Csharp\bee1004\bee1004\obj\Debug\net8.0\bee1004.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kaiqu\Csharp\bee1004\bee1004\obj\Debug\net8.0\bee1004.AssemblyInfoInputs.cache
+C:\Users\kaiqu\Csharp\bee1004\bee1004\obj\Debug\net8.0\bee1004.AssemblyInfo.cs
+C:\Users\kaiqu\Csharp\bee1004\bee1004\obj\Debug\net8.0\bee1004.csproj.CoreCompileInputs.cache
+C:\Users\kaiqu\Csharp\bee1004\bee1004\obj\Debug\net8.0\bee1004.dll
+C:\Users\kaiqu\Csharp\bee1004\bee1004\obj\Debug\net8.0\refint\bee1004.dll
+C:\Users\kaiqu\Csharp\bee1004\bee1004\obj\Debug\net8.0\bee1004.pdb
+C:\Users\kaiqu\Csharp\bee1004\bee1004\obj\Debug\net8.0\bee1004.genruntimeconfig.cache
+C:\Users\kaiqu\Csharp\bee1004\bee1004\obj\Debug\net8.0\ref\bee1004.dll
